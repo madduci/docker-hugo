@@ -8,7 +8,7 @@ WORKDIR /site
 
 EXPOSE 1313
 
-ENV HUGO_VERSION=0.170.0
+ENV HUGO_VERSION=0.171.0
 
 RUN apk update \
     && apk --update add \
